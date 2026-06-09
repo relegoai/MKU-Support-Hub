@@ -1,0 +1,15 @@
+crawl4ai
+tiktoken
+# openai 
+openai-agents
+psycopg[binary]
+pgvector
+fastapi
+uvicorn
+pydantic
+python-dotenv
+pytest
+pytest-mock
+httpx
+pypdf
+fpdf2

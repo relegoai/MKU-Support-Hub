@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --background: 249 250 251;
+  --foreground: 31 41 55;
+  --muted: 75 85 99;
+  --border: 229 231 235;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: rgb(var(--foreground));
+  background: rgb(var(--background));
+  font-feature-settings: 'ss01' on, 'ss02' on, 'cv02' on, 'cv03' on;
+}
+
+::selection {
+  background: rgba(66, 214, 255, 0.25);
+  color: white;
+}
+
+@layer base {
+  button,
+  input,
+  textarea {
+    font: inherit;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .animate-stream-cursor {
+    display: inline-block;
+    width: 2px;
+    height: 1.25rem;
+    background-color: currentColor;
+    margin-left: 0.25rem;
+    vertical-align: text-bottom;
+    animation: stream-blink 1s infinite;
+  }
+
+  @keyframes stream-blink {
+    0%, 49% {
+      opacity: 1;
+    }
+    50%, 100% {
+      opacity: 0;
+    }
+  }
+
+  .glass-gradient {
+    background:
+      linear-gradient(180deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02)),
+      rgba(255, 255, 255, 0.04);
+  }
+}

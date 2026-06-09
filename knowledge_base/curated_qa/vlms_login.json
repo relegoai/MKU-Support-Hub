@@ -1,0 +1,6 @@
+{
+    "question": "I can't log in to VLMS. What do I do?",
+    "answer": "Go to vlms.mku.ac.ke and click 'Sign in with MKU Email'. You'll be redirected to the Microsoft login page. Use your student email (e.g. bit202253764@mylife.mku.ac.ke) and your normal MKU password. If you get an MFA prompt, open your Microsoft Authenticator app and approve the request.",
+    "category": "vlms",
+    "tags":["login", "mfa", "access"]
+  }

@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Node / frontend
+node_modules/
+.next/
+out/
+
+# Local config and secrets
+.env
+.env.*
+
+# OS / editor files
+.DS_Store
+.vscode/
+
+# Generated exports
+MKU_Support_Hub_Project_Overview.html
+MKU_Support_Hub_Project_Overview.pdf
+
+# Docker helpers and draft docs kept out of the GitHub upload
+Dockerfile
+docker-compose.yml
+.dockerignore
+README_KNOWLEDGE_BASE_UPLOAD_SYSTEM.md
+README_PRODUCTION_ROADMAP.md
+README_PROJECT_OVERVIEW.mdknowledge_base/pdfs/

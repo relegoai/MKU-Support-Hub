@@ -1,0 +1,14 @@
+{
+  "https://vlms.mku.ac.ke/": {
+    "file": "knowledge_base/vlms/home.md",
+    "target": "vlms",
+    "timestamp": "2026-05-09T11:36:35.134104",
+    "word_count": 918
+  },
+  "https://www.mku.ac.ke/academic-programmes/": {
+    "file": "knowledge_base/academic/academic-programmes.md",
+    "target": "academic",
+    "timestamp": "2026-05-09T11:37:25.701800",
+    "word_count": 1826
+  }
+}
